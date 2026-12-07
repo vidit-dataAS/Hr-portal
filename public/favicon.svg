@@ -1,0 +1,7 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TalentHR">
+  <!-- TalentHR custom mark: two-tone peak with a data-point above -->
+  <circle cx="32" cy="8" r="4.4" fill="#6FC49A" />
+  <path d="M32 15 L10 56 L21 56 L32 33 Z" fill="#2C7A8C" />
+  <path d="M32 15 L54 56 L43 56 L32 33 Z" fill="#225675" />
+  <rect x="18" y="43" width="28" height="6" rx="3" fill="#5472D2" />
+</svg>
