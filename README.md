@@ -1,5 +1,9 @@
 # TalentHR — AI CV Screening Portal
 
+## Overview
+
+![TalentHR dashboard](docs/screenshots/dashboard.png)
+
 TalentHR is a React + Vite web app that helps HR teams screen candidate CVs.
 Upload a CV (PDF, DOCX, TXT or an image) in the **CV Inbox** and a 7-step AI
 pipeline runs live: extract → entity-extract → embed → RAG retrieve → score →
@@ -16,13 +20,7 @@ email through EmailJS.
 - **Data:** stored in your browser's `localStorage`; Excel import/export via SheetJS.
 - **Pages:** Dashboard, Job Postings, CV Inbox, Candidates, Settings.
 
-## Screenshots
-
-**Dashboard** — CV volume, decision ratio, score trends and live pipeline status
-
-![TalentHR dashboard](docs/screenshots/dashboard.png)
-
-**Candidates** — search, filter, compare and act on screened candidates
+**Candidates:** search, filter, compare and act on screened candidates.
 
 ![TalentHR candidates list](docs/screenshots/candidates.png)
 
