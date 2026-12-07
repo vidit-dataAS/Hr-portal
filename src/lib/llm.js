@@ -3,7 +3,7 @@
 // system, prompt, temperature, maxTokens, json }).
 
 import { proxyFetch } from './aiProxy.js'
-import { APP_CONFIG } from '../config.js'
+import { APP_CONFIG } from '../appConfig.js'
 
 // Models available on Groq's free/standard tier. Keep this list to models that
 // reliably resolve — a model the key can't access returns a hard 404 and fails

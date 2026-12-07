@@ -1,6 +1,6 @@
 // Demo seed data + default settings used on first load.
 // Secrets and company details come from the private src/config.js file.
-import { APP_CONFIG } from '../config.js'
+import { APP_CONFIG } from '../appConfig.js'
 
 export const DEFAULT_SETTINGS = {
   groqApiKey: APP_CONFIG.groq.apiKey,
