@@ -7,3 +7,6 @@ dist
 
 # Private — contains live API keys / EmailJS credentials
 src/config.js
+
+.vercel
+.env*
